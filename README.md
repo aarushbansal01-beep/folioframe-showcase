@@ -2,7 +2,7 @@
 
 **[Try Folioframe live](https://folioframe.streamlit.app/)**
 
-Streamlit deploys the live app from this repository. The earlier Folioframe commit history is preserved in a Git backup.
+Streamlit deploys the live app from this repository. The earlier Folioframe commit history is preserved in a Git backup. Folioframe builds on [Nova AI Studio](https://github.com/Dev-007-Dev/nova-ai-studio).
 
 Folioframe is a local-first image workspace for finding, editing, and revisiting photos. Search a collection in plain language, apply a preset or describe an edit, and compare the result with the original. Each edit is saved as a new version.
 
@@ -60,4 +60,4 @@ Cloud processing can send images or prompt context to the selected provider. Pro
 
 ## Credits
 
-Folioframe’s interface redesign and deployment are maintained by [aarushbansal01-beep](https://github.com/aarushbansal01-beep). The project builds on [Nova AI Studio by Dev-007-Dev](https://github.com/Dev-007-Dev/nova-ai-studio).
+Folioframe’s interface redesign and deployment are maintained by [aarushbansal01-beep](https://github.com/aarushbansal01-beep).
