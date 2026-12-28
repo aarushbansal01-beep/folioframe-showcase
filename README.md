@@ -2,7 +2,7 @@
 
 **[Try Folioframe live](https://folioframe.streamlit.app/)**
 
-Streamlit deploys the live app from this repository. The [original development repository](https://github.com/aarushbansal01-beep/folioframe) contains the earlier commit history.
+Streamlit deploys the live app from this repository. The earlier Folioframe commit history is preserved in a Git backup.
 
 Folioframe is a local-first image workspace for finding, editing, and revisiting photos. Search a collection in plain language, apply a preset or describe an edit, and compare the result with the original. Each edit is saved as a new version.
 
